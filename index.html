@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ascone</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+
+    <nav id="navbar">
+        <a href="#" class="nav-logo">
+            <div class="logo-icon">
+                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M12 2L3 7v10l9 5 9-5V7L12 2z" fill="white" fill-opacity="0.2" stroke="white"
+                        stroke-width="1.5" stroke-linejoin="round" />
+                    <path d="M12 7v10M7 9.5l5 3 5-3" stroke="white" stroke-width="1.5" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                </svg>
+            </div>
+            <span class="logo-text">Asco<span>ne</span></span>
+        </a>
+
+        <div class="nav-links">
+            <a href="#">Features</a>
+            <a href="#">Accounts</a>
+            <a href="#">Company</a>
+            <a href="#">Insights</a>
+        </div>
+
+        <div class="nav-right">
+            <button class="btn-login">Login</button>
+            <button class="btn-signup">
+                Sign Up
+                <svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M3 8h10M9 4l4 4-4 4" stroke="white" stroke-width="1.6" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                </svg>
+            </button>
+        </div>
+
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="#">Features</a>
+            <a href="#">Accounts</a>
+            <a href="#">Company</a>
+            <a href="#">Insights</a>
+            <div class="mobile-divider"></div>
+            <div class="mobile-btns">
+                <button class="btn-login">Login</button>
+                <button class="btn-signup">
+                    Sign Up
+                    <svg viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M3 8h10M9 4l4 4-4 4" stroke="white" stroke-width="1.6" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="left">
+            <a href="#" class="try-link">Try it now <svg viewBox="0 0 12 12" fill="none">
+                    <path d="M2 6h8M7 3l3 3-3 3" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"
+                        stroke-linejoin="round" />
+                </svg></a>
+            <h1 class="hero-heading">Change the way<br>you use your <span class="accent-word">Money</span></h1>
+            <p class="hero-desc">From your everyday spending, to planning for your future with saving and investment,
+                Ascone helps you get more from your money.</p>
+            <div class="cta-row">
+                <button class="btn-cta">Get started now <svg viewBox="0 0 14 14" fill="none">
+                        <path d="M2 7h10M8 3l4 4-4 4" stroke="#fff" stroke-width="1.6" stroke-linecap="round"
+                            stroke-linejoin="round" />
+                    </svg></button>
+                <div class="rating-row">
+                    <div class="stars"><span class="star">★</span><span class="star">★</span><span
+                            class="star">★</span><span class="star">★</span><span class="star">★</span></div>
+                    <div class="rating-text"><strong>4.9 / 5.0</strong>From 12k+ reviews</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="right">
+            <div class="card card-phone">
+                <div class="phone-wrapper">
+                    <div class="phone-glow"></div>
+                    <div
+                        style="position:relative;z-index:1;width:100%;display:flex;justify-content:center;padding:20px 20px 0;">
+                        <div class="phone-frame">
+                            <div class="phone-screen">
+                                <div class="phone-notch"></div>
+                                <div class="phone-stat">Total Balance</div>
+                                <div class="phone-amount">$24,830</div>
+                                <div style="font-size:8px;color:rgba(255,255,255,0.35);margin-top:-4px;">+2.4% this
+                                    month</div>
+                                <div
+                                    style="margin-top:8px;background:rgba(255,255,255,0.05);border-radius:8px;padding:8px;">
+                                    <div style="font-size:8px;color:rgba(255,255,255,0.4);margin-bottom:6px;">Spending
+                                    </div>
+                                    <div class="phone-bar-row">
+                                        <div class="phone-bar" style="height:40%"></div>
+                                        <div class="phone-bar" style="height:65%"></div>
+                                        <div class="phone-bar active" style="height:85%"></div>
+                                        <div class="phone-bar" style="height:50%"></div>
+                                        <div class="phone-bar" style="height:70%"></div>
+                                        <div class="phone-bar active" style="height:90%"></div>
+                                        <div class="phone-bar" style="height:55%"></div>
+                                    </div>
+                                </div>
+                                <div style="margin-top:8px;display:flex;gap:6px;">
+                                    <div
+                                        style="flex:1;background:rgba(61,140,61,0.2);border-radius:6px;padding:6px;text-align:center;">
+                                        <div style="font-size:7px;color:rgba(255,255,255,0.4);">Savings</div>
+                                        <div style="font-size:10px;color:#fff;font-weight:600;">$8,240</div>
+                                    </div>
+                                    <div
+                                        style="flex:1;background:rgba(255,255,255,0.05);border-radius:6px;padding:6px;text-align:center;">
+                                        <div style="font-size:7px;color:rgba(255,255,255,0.4);">Invest</div>
+                                        <div style="font-size:10px;color:#3d8c3d;font-weight:600;">$16,590</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-phone-label">Manage from your phone</div>
+            </div>
+
+            <div class="card card-currencies">
+                <span class="card-top-right">56+</span>
+                <div class="card-label">Available</div>
+                <div class="currency-title">Currencies</div>
+                <div style="margin-top:16px;"><svg viewBox="0 0 36 36" fill="none"
+                        style="width:40px;height:40px;opacity:.3;">
+                        <circle cx="18" cy="18" r="16" stroke="#052305" stroke-width="1.5" />
+                        <ellipse cx="18" cy="18" rx="7" ry="16" stroke="#052305" stroke-width="1.5" />
+                        <line x1="2" y1="18" x2="34" y2="18" stroke="#052305" stroke-width="1.5" />
+                        <line x1="4" y1="10" x2="32" y2="10" stroke="#052305" stroke-width="1" />
+                        <line x1="4" y1="26" x2="32" y2="26" stroke="#052305" stroke-width="1" />
+                    </svg></div>
+                <div style="display:flex;gap:5px;margin-top:8px;flex-wrap:wrap;">
+                    <span
+                        style="font-size:10px;background:rgba(5,35,5,0.07);color:#4a6b4a;padding:3px 8px;border-radius:20px;">USD</span>
+                    <span
+                        style="font-size:10px;background:rgba(5,35,5,0.07);color:#4a6b4a;padding:3px 8px;border-radius:20px;">EUR</span>
+                    <span
+                        style="font-size:10px;background:rgba(5,35,5,0.07);color:#4a6b4a;padding:3px 8px;border-radius:20px;">GBP</span>
+                </div>
+            </div>
+
+            <div class="card card-users">
+                <div class="top-right-icon"><svg viewBox="0 0 14 14" fill="none">
+                        <path d="M7 1v12M1 7h12" stroke="#052305" stroke-width="1.5" stroke-linecap="round" />
+                    </svg></div>
+                <div class="card-stars"><span class="card-star">★</span><span class="card-star">★</span></div>
+                <div class="card-user-label">Community</div>
+                <div class="card-user-title">Users Active</div>
+                <div class="avatars">
+                    <div class="avatar avatar-a">AK</div>
+                    <div class="avatar avatar-b">SJ</div>
+                    <div class="avatar avatar-c">MR</div>
+                    <div class="avatar-plus">+4k</div>
+                </div>
+            </div>
+
+            <div class="card card-stats">
+                <div class="stats-top">
+                    <div>
+                        <div class="stats-amount">$196,000</div>
+                        <div class="stats-sub">Total portfolio growth</div>
+                    </div>
+                    <div class="stats-circle">
+                        <svg viewBox="0 0 14 14" fill="none">
+                            <path d="M7 11V3M3 6l4-4 4 4" stroke="#052305" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                    </div>
+                </div>
+                <div class="chart-area"><canvas id="graphCanvas" height="64"></canvas></div>
+            </div>
+        </div>
+    </section>
+
+    <!--  About Section -->
+      <section class="about">
+    
+    <div class="small-text">About Us</div>
+
+    <div class="about-heading">One App for All Your Money Things</div>
+
+    <div class="about-desc">
+      Remove all the friction that stands in the way of your money goals.
+    </div>
+
+    <div class="cards">
+
+      <!-- Left Card -->
+      <div class="card about-left">
+        <h3>Grow Savings Faster</h3>
+
+        <div class="about-graph">
+          <div class="about-line"></div>
+        </div>
+
+        <p style="margin-top:15px;color:#9acd9a;">+32% growth this year</p>
+      </div>
+
+      <!-- Right Card -->
+      <div class="card about-right">
+        <h3>Send Across the Global</h3>
+
+        <div class="about-icons">
+          <div class="about-icon-box">
+            <div class="about-icon">💸</div>
+            <div>Fast Transfers</div>
+          </div>
+
+          <div class="icon-box">
+            <div class="icon">🔒</div>
+            <div>Secure Payments</div>
+          </div>
+
+          <div class="icon-box">
+            <div class="icon">🌍</div>
+            <div>Global Reach</div>
+          </div>
+
+          <div class="icon-box">
+            <div class="icon">⚡</div>
+            <div>Low Fees</div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Values Section -->
+<section class="values-section">
+
+    <!-- Top -->
+    <div class="values-top">
+
+        <div class="values-left">
+            <div class="values-small-text">Values</div>
+            <div class="values-heading">Make your spend, well-spent</div>
+        </div>
+
+        <div class="values-desc">
+            Manages a diversified group of specialized private credit brands with efficient tech-enabled processes.
+        </div>
+
+    </div>
+
+    <!-- Cards -->
+    <div class="values-cards">
+
+        <!-- Card 1 -->
+        <div class="values-card">
+            <div class="values-icon"><i class="fa-regular fa-circle"></i></div>
+            <h3>Transparency</h3>
+            <p>
+                We ensure complete clarity in every transaction so you always know where your money goes.
+            </p>
+            <div class="values-arrow">↗</div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="values-card">
+            <div class="values-icon"><i class="fa-regular fa-square"></i></div>
+            <h3>Creative Expansion</h3>
+            <p>
+                We innovate continuously to provide smarter financial solutions for a growing global audience.
+            </p>
+            <div class="values-arrow">↗</div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="values-card3">
+            <div class="values-icon"><i class="fa-regular fa-circle"></i></div>
+            <h3>Private Credit Investment</h3>
+            <p>
+                We offer secure and strategic investment opportunities tailored for long-term financial growth.
+            </p>
+            <div class="values-arrow">↗</div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Feature Section -->
+
+<section class="feature-section">
+
+  <div class="feature-overlay"></div>
+
+  <div class="feature-container">
+
+    <!-- LEFT -->
+    <div class="feature-left">
+
+      <div class="feature-stat">
+        <h2>$14B</h2>
+        <p>Funds and syndicates</p>
+      </div>
+
+      <div class="feature-stat">
+        <h2>23k+</h2>
+        <p>Raised by active startups</p>
+      </div>
+
+    </div>
+
+    <!-- RIGHT -->
+    <div class="feature-right">
+      <div class="feature-small">Numbers</div>
+      <div class="feature-heading">
+        Market and Build the solution
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- Faq Section -->
+
+<section class="faq-section">
+
+  <div class="faq-container">
+
+    <!-- LEFT -->
+    <div class="faq-left">
+      <div class="faq-small">FAQ</div>
+      <div class="faq-heading">Frequently Asked questions</div>
+    </div>
+
+    <!-- RIGHT -->
+    <div class="faq-right">
+
+      <!-- FAQ 1 -->
+      <div class="faq-item">
+        <div class="faq-question">
+          What is this platform about?
+          <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-answer">
+          This platform helps you manage, grow, and transfer your money seamlessly with modern financial tools.
+        </div>
+      </div>
+
+      <!-- FAQ 2 -->
+      <div class="faq-item">
+        <div class="faq-question">
+          Is my money secure?
+          <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-answer">
+          Yes, we use advanced encryption and secure systems to ensure your transactions and funds are protected.
+        </div>
+      </div>
+
+      <!-- FAQ 3 -->
+      <div class="faq-item">
+        <div class="faq-question">
+          Can I send money globally?
+          <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-answer">
+          Absolutely, you can send money across the globe quickly with minimal fees and high reliability.
+        </div>
+      </div>
+
+      <!-- FAQ 4 -->
+      <div class="faq-item">
+        <div class="faq-question">
+          How fast are the transactions?
+          <span class="faq-icon">+</span>
+        </div>
+        <div class="faq-answer">
+          Most transactions are processed instantly or within a few minutes depending on the region.
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- Footer  -->
+ <footer class="footer">
+
+  <div class="footer-container">
+
+    <!-- LEFT SIDE -->
+    <div class="footer-links">
+
+      <div class="footer-column">
+        <h4>Account</h4>
+        <ul>
+          <li>Saving</li>
+          <li>Join Accounts</li>
+          <li>Crypto</li>
+          <li>Freelance</li>
+          <li>Commodities</li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h4>Help</h4>
+        <ul>
+          <li>Customer Help</li>
+          <li>Community</li>
+          <li>Blog</li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h4>Finance</h4>
+        <ul>
+          <li>Cards</li>
+          <li>Linked Accounts</li>
+          <li>Payment</li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h4>Company</h4>
+        <ul>
+          <li>About us</li>
+          <li>Contact</li>
+          <li>Career</li>
+          <li>Sustainability</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <!-- RIGHT SIDE -->
+    <div class="footer-right">
+      <div class="footer-logo">Ascone</div>
+      <div class="footer-location">India • Global Financial Services</div>
+    </div>
+
+  </div>
+
+  <!-- BOTTOM BAR -->
+  <div class="footer-bottom">
+
+    <div class="footer-copy">
+      © 2026 Ascone. All rights reserved.
+    </div>
+
+    <div class="footer-policy">
+      <span>Privacy Policy</span>
+      <span>Terms & Conditions</span>
+      <span>Disclosure</span>
+    </div>
+
+  </div>
+
+</footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
