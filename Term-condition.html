@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Terms & Conditions - Ascone</title>
+  <style>
+    :root {
+      --brand:#052305;
+      --brand2:#0a3d0a;
+      --brand3:#1a5c1a;
+      --brand-fade:rgba(5,35,5,0.07);
+      --accent:#3d8c3d;
+      --text:#052305;
+      --muted:#4a6b4a;
+      --lighter:#7a9e7a;
+      --border:rgba(5,35,5,0.1);
+      --white:#fff;
+      --page-bg:#f5faf4;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: var(--page-bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--brand), var(--brand3));
+      color: var(--white);
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      color: var(--lighter);
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 20px;
+      background: var(--white);
+      border-radius: 12px;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    }
+
+    h2 {
+      margin-top: 30px;
+      margin-bottom: 10px;
+      color: var(--brand2);
+    }
+
+    p {
+      margin-bottom: 15px;
+      color: var(--muted);
+    }
+
+    ul {
+      margin-left: 20px;
+      margin-bottom: 15px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: var(--muted);
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 10px 20px;
+      background: var(--accent);
+      color: var(--white);
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      text-decoration: none;
+    }
+
+    .btn:hover {
+      background: var(--brand3);
+    }
+
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 2rem;
+      }
+
+      .container {
+        margin: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Terms & Conditions</h1>
+    <p>Please read these terms carefully before using Ascone</p>
+  </header>
+
+  <div class="container">
+
+    <p>By accessing or using Ascone, you agree to be bound by these Terms and Conditions.</p>
+
+    <h2>1. Use of Service</h2>
+    <p>You agree to use our platform only for lawful purposes and in accordance with these terms.</p>
+
+    <h2>2. Account Responsibility</h2>
+    <p>You are responsible for maintaining the confidentiality of your account and all activities under it.</p>
+
+    <h2>3. Transactions</h2>
+    <p>All financial transactions must be accurate and authorized. We are not responsible for user errors.</p>
+
+    <h2>4. Fees</h2>
+    <p>Some services may include fees. These will be clearly communicated before any transaction.</p>
+
+    <h2>5. Prohibited Activities</h2>
+    <ul>
+      <li>Fraudulent or illegal activities</li>
+      <li>Unauthorized access to systems</li>
+      <li>Abuse or misuse of the platform</li>
+    </ul>
+
+    <h2>6. Limitation of Liability</h2>
+    <p>Ascone is not liable for any indirect or consequential damages resulting from use of the platform.</p>
+
+    <h2>7. Termination</h2>
+    <p>We reserve the right to suspend or terminate accounts that violate these terms.</p>
+
+    <h2>8. Changes to Terms</h2>
+    <p>We may update these terms at any time. Continued use means you accept the updated terms.</p>
+
+    <h2>9. Contact Us</h2>
+    <p>If you have questions, contact us at: support@ascone.com</p>
+
+    <a href="#" class="btn" onclick="goBack()">Back to Home</a>
+
+  </div>
+
+  <footer>
+    © 2026 Ascone. All rights reserved.
+  </footer>
+
+  <script>
+    function goBack() {
+      window.history.back();
+    }
+  </script>
+
+</body>
+</html>
